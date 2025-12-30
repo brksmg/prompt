@@ -1,0 +1,26 @@
+{
+  "name": "ai-video-prompt-generator",
+  "version": "1.0.0",
+  "description": "Professional mobile-first web application for generating AI prompts for short-form vertical videos",
+  "main": "index.php",
+  "scripts": {
+    "dev": "php -S localhost:8000",
+    "build": "echo 'No build step required for PHP'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "ai",
+    "video",
+    "prompts",
+    "vertical-video",
+    "content-creation",
+    "openrouter",
+    "php",
+    "mobile-first"
+  ],
+  "author": "AI Video Prompt Generator Team",
+  "license": "MIT",
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  }
+}

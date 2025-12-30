@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "index.php",
+      "use": "@vercel/php"
+    },
+    {
+      "src": "admin.php",
+      "use": "@vercel/php"
+    },
+    {
+      "src": "api.php",
+      "use": "@vercel/php"
+    },
+    {
+      "src": "config.php",
+      "use": "@vercel/php"
+    },
+    {
+      "src": "auth.php",
+      "use": "@vercel/php"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/index.php"
+    },
+    {
+      "src": "/admin",
+      "dest": "/admin.php"
+    },
+    {
+      "src": "/api",
+      "dest": "/api.php"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ],
+  "functions": {
+    "index.php": {
+      "maxDuration": 10
+    },
+    "admin.php": {
+      "maxDuration": 10
+    },
+    "api.php": {
+      "maxDuration": 60
+    }
+  },
+  "env": {
+    "PHP_VERSION": "8.1"
+  }
+}
